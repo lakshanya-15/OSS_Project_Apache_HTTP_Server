@@ -1,13 +1,20 @@
 Open Source Software Audit: Apache HTTP Server
+
 Student Name: Lakshanya Chhabra
+
 Registration Number: 24BCE11517
+
 Course: Open Source Software (OSS NGMC)
+
 Submission Date: 31/03/2026 
+
 📌 Project Overview
+
 This capstone project provides an in-depth audit of the Apache HTTP Server, exploring its historical evolution, licensing philosophy, ethical development model, and its deep integration within the Linux ecosystem. The project also includes a suite of five functional shell scripts designed for system administration and automation within an open-source environment.
 
 ________________________________________
 📂 Project Structure
+
 The project is divided into the following core sections:
 •	Part A: Origin & Philosophy: Detailed analysis of Apache's creation in 1995 to solve the fragmentation of the NCSA HTTP server, and an evaluation of the Apache License 2.0.
 
@@ -18,7 +25,9 @@ The project is divided into the following core sections:
 •	Part D: Critical Analysis: A comparison between Apache (OSS) and proprietary alternatives like Microsoft IIS or NGINX Plus.
 ________________________________________
 💻 Shell Scripts Included
+
 This repository contains five utility scripts developed to automate server auditing and system reporting:
+
 1.	script1.sh - System Identity Report: Generates a summary of the Linux kernel, distro, uptime, and current Apache service status.
 
 2.	script2.sh - FOSS Package Inspector: Uses dpkg and case statements to verify the version and description of installed packages.
